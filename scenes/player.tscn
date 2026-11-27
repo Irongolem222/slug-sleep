@@ -70,3 +70,5 @@ autoplay = "idle"
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1466556642]
 position = Vector2(-0.5, 0)
 shape = SubResource("RectangleShape2D_wvhbo")
+
+[node name="jump sound" type="AudioStreamPlayer2D" parent="." unique_id=536838984]

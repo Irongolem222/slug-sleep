@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://kkc2f6jasi3b"
+path="res://.godot/imported/backgroundmusicmaster-pixel-adventure-382649.mp3-91ad9aed47196ff33e46a5837bb8203a.mp3str"
+
+[deps]
+
+source_file="res://new assettss/sounds/backgroundmusicmaster-pixel-adventure-382649.mp3"
+dest_files=["res://.godot/imported/backgroundmusicmaster-pixel-adventure-382649.mp3-91ad9aed47196ff33e46a5837bb8203a.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
