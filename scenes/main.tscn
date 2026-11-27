@@ -1,11 +1,7 @@
 [gd_scene format=3 uid="uid://dtm47lh3ubaka"]
 
-[ext_resource type="PackedScene" uid="uid://nssyp3bmr3k6" path="res://scenes/player.tscn" id="1_o5qli"]
 [ext_resource type="PackedScene" uid="uid://k5nn8tjwcsx7" path="res://scenes/levels/levelroot.tscn" id="2_0wfyh"]
 
 [node name="Main" type="Node2D" unique_id=1254508807]
-
-[node name="player" parent="." unique_id=820673970 instance=ExtResource("1_o5qli")]
-position = Vector2(368, 225)
 
 [node name="levelroot" parent="." unique_id=579406688 instance=ExtResource("2_0wfyh")]

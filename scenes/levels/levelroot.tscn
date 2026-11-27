@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://k5nn8tjwcsx7"]
 
 [ext_resource type="Texture2D" uid="uid://bjm152wj3yi2r" path="res://new assettss/platformer tiles1.png" id="1_1vlcl"]
+[ext_resource type="Texture2D" uid="uid://bxb5nmyud288h" path="res://new assettss/Background.png" id="1_2exp6"]
 [ext_resource type="Texture2D" uid="uid://d0wgl0liiru0r" path="res://new assettss/platformer tiles2.png" id="2_xoqh5"]
 [ext_resource type="Texture2D" uid="uid://41agutibgw0q" path="res://new assettss/platformer tiles3.png" id="3_2exp6"]
 [ext_resource type="Texture2D" uid="uid://cvxqdbynuwo10" path="res://new assettss/platformer tiles4.png" id="4_w8hm2"]
@@ -11,14 +12,17 @@
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mcodj"]
 texture = ExtResource("1_1vlcl")
 0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0jm1u"]
 texture = ExtResource("2_xoqh5")
 0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4kajk"]
 texture = ExtResource("3_2exp6")
 0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, -8, 8, -8, 8, 8, -8, 8)
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_akvvm"]
 texture = ExtResource("4_w8hm2")
@@ -33,6 +37,7 @@ texture = ExtResource("6_fqrg7")
 0:0/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_wvhbo"]
+physics_layer_0/collision_layer = 1
 sources/0 = SubResource("TileSetAtlasSource_mcodj")
 sources/1 = SubResource("TileSetAtlasSource_0jm1u")
 sources/2 = SubResource("TileSetAtlasSource_4kajk")
@@ -43,9 +48,15 @@ sources/5 = SubResource("TileSetAtlasSource_e1q7c")
 [node name="levelroot" type="Node2D" unique_id=579406688]
 scale = Vector2(4, 4)
 
+[node name="TextureRect" type="TextureRect" parent="." unique_id=908023255]
+offset_right = 288.0
+offset_bottom = 162.25
+texture = ExtResource("1_2exp6")
+
 [node name="TileMap" type="TileMap" parent="." unique_id=660790729]
 tile_set = SubResource("TileSet_wvhbo")
 format = 2
-layer_0/tile_data = PackedInt32Array(524288, 1, 0, 524289, 1, 0, 524290, 1, 0, 524291, 0, 0, 589827, 2, 0, 589826, 2, 0, 589825, 2, 0, 589824, 2, 0, 589828, 1, 0, 589829, 1, 0, 589830, 1, 0, 589831, 0, 0, 589836, 2, 0, 589837, 2, 0, 589838, 0, 0, 589841, 2, 0, 524305, 0, 1610612736, 589842, 0, 0, 589845, 0, 1610612736, 589846, 1, 0, 589847, 1, 0, 589848, 1, 0, 589849, 1, 0, 589850, 1, 0, 524300, 1, 1610612736, 458764, 1, 1610612736, 393228, 0, 1610612736, 524301, 0, 0, 589835, 0, 1610612736, 655366, 2, 0, 655365, 2, 0, 655364, 2, 0, 655363, 2, 0, 655360, 2, 0, 655361, 2, 0, 655362, 2, 0, 655367, 1, 1342177280, 655371, 1, 1610612736, 655372, 2, 0, 655373, 2, 0, 655374, 1, 1342177280, 655377, 2, 0, 655378, 2, 0, 655386, 2, 0, 655385, 2, 1342177280, 655384, 2, 0, 655383, 2, 0, 655382, 2, 1610612736, 655381, 1, 1610612736, 589840, 0, 1610612736, 655376, 1, 1610612736, 655379, 0, 0, 262149, 1, 805306368, 262150, 1, 805306368, 262148, 0, 805306368, 262151, 0, 1342177280, 12, 0, 1342177280, 11, 1, 805306368, 10, 1, 805306368, 9, 1, 805306368, 19, 1, 805306368, 18, 1, 805306368, 17, 1, 805306368, 16, 0, 805306368, 65556, 0, 805306368, 21, 0, 1342177280, 8, 0, 805306368, 20, 2, 805306368)
+layer_0/tile_data = PackedInt32Array(524288, 1, 0, 524289, 1, 0, 524290, 1, 0, 524291, 0, 0, 589827, 2, 0, 589826, 2, 0, 589825, 2, 0, 589824, 2, 0, 589828, 1, 0, 589829, 1, 0, 589830, 1, 0, 589831, 0, 0, 589836, 2, 0, 589837, 2, 0, 589838, 0, 0, 589841, 2, 0, 524305, 0, 1610612736, 589842, 0, 0, 589845, 0, 1610612736, 589846, 1, 0, 589847, 1, 0, 589848, 1, 0, 589849, 1, 0, 589850, 1, 0, 524300, 1, 1610612736, 458764, 1, 1610612736, 393228, 0, 1610612736, 524301, 0, 0, 589835, 0, 1610612736, 655366, 2, 0, 655365, 2, 0, 655364, 2, 0, 655363, 2, 0, 655360, 2, 0, 655361, 2, 0, 655362, 2, 0, 655367, 1, 1342177280, 655371, 1, 1610612736, 655372, 2, 0, 655373, 2, 0, 655374, 1, 1342177280, 655377, 2, 0, 655378, 2, 0, 655386, 2, 0, 655385, 2, 1342177280, 655384, 2, 0, 655383, 2, 0, 655382, 2, 1610612736, 655381, 1, 1610612736, 589840, 0, 1610612736, 655376, 1, 1610612736, 655379, 0, 0, 262149, 1, 805306368, 262150, 1, 805306368, 262148, 0, 805306368, 262151, 0, 1342177280, 12, 0, 1342177280, 11, 1, 805306368, 10, 1, 805306368, 9, 1, 805306368, 19, 1, 805306368, 18, 1, 805306368, 17, 1, 805306368, 16, 0, 805306368, 65556, 0, 805306368, 21, 0, 1342177280, 8, 0, 805306368, 20, 2, 805306368, 720895, 2, 0, 655359, 2, 0, 589823, 2, 0, 524287, 2, 0, 458751, 2, 0, 393215, 2, 0, 327679, 2, 0, 65535, 2, 0, 131071, 2, 0, 196607, 2, 0, 262143, 2, 0)
 
 [node name="player" parent="." unique_id=820673970 instance=ExtResource("7_xoqh5")]
+position = Vector2(33.5, 99.5)

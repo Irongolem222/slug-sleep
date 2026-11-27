@@ -52,20 +52,21 @@ animations = [{
 }],
 "loop": 1,
 "name": &"running",
-"speed": 5.0
+"speed": 8.0
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wvhbo"]
 size = Vector2(13, 14)
 
 [node name="player" type="CharacterBody2D" unique_id=820673970]
-scale = Vector2(4, 4)
+scale = Vector2(1.5, 1.5)
 script = ExtResource("1_tuyoq")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1863889155]
 sprite_frames = SubResource("SpriteFrames_wvhbo")
 animation = &"running"
 autoplay = "idle"
+frame_progress = 0.9986145
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1466556642]
 position = Vector2(-0.5, 0)
