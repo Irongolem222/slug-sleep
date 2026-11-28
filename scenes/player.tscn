@@ -96,7 +96,7 @@ animations = [{
 }],
 "loop": 1,
 "name": &"dying",
-"speed": 7.0
+"speed": 9.0
 }, {
 "frames": [{
 "duration": 1.0,
