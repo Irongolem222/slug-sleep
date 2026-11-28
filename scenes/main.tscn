@@ -1,7 +1,9 @@
 [gd_scene format=3 uid="uid://dtm47lh3ubaka"]
 
+[ext_resource type="Script" uid="uid://ca6atk1j50srq" path="res://scripts/main.gd" id="1_0wfyh"]
 [ext_resource type="PackedScene" uid="uid://k5nn8tjwcsx7" path="res://scenes/levels/levelroot.tscn" id="2_0wfyh"]
 
 [node name="Main" type="Node2D" unique_id=1254508807]
+script = ExtResource("1_0wfyh")
 
 [node name="levelroot" parent="." unique_id=579406688 instance=ExtResource("2_0wfyh")]
