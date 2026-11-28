@@ -59,7 +59,7 @@ animations = [{
 size = Vector2(13, 14)
 
 [node name="player" type="CharacterBody2D" unique_id=820673970]
-scale = Vector2(1.5, 1.5)
+scale = Vector2(1.2, 1.2)
 script = ExtResource("1_tuyoq")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1863889155]

@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://dod8gsfokcg8q"]
+
+[ext_resource type="Script" uid="uid://dsk5utjhtf04e" path="res://scripts/evil_slug.gd" id="1_w3glp"]
+[ext_resource type="Texture2D" uid="uid://dqmx21c6yrxyu" path="res://new assettss/evil slugg1.png" id="1_wiphj"]
+[ext_resource type="Texture2D" uid="uid://bwfm5xvy0yug5" path="res://new assettss/evil slugg2.png" id="2_w3glp"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_h0m0k"]
+atlas = ExtResource("1_wiphj")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_scauy"]
+atlas = ExtResource("2_w3glp")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wvhbo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_h0m0k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_scauy")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ifow5"]
+size = Vector2(11, 16)
+
+[node name="evil slug" type="Area2D" unique_id=1756866628]
+script = ExtResource("1_w3glp")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=255327569]
+sprite_frames = SubResource("SpriteFrames_wvhbo")
+autoplay = "default"
+frame = 1
+frame_progress = 0.5823387
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1980755067]
+position = Vector2(-2.5, 2)
+shape = SubResource("RectangleShape2D_ifow5")
+
+[node name="Timer" type="Timer" parent="." unique_id=2117858482]
+autostart = true
+
+[connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]
