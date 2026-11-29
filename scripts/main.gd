@@ -30,7 +30,8 @@ func on_player_died(body):
 	body.die()
 	print("player dies")
 	
-	
+#--- score
+
 func increase_score() -> void:
 	score += 1
 	print(score)
