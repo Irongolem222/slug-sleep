@@ -72,3 +72,4 @@ position = Vector2(-1, -1)
 shape = SubResource("CapsuleShape2D_2o4a8")
 
 [connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="animation_looped" from="AnimatedSprite2D" to="." method="_on_animated_sprite_2d_animation_looped"]
