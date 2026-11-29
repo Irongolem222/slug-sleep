@@ -12,6 +12,7 @@
 [ext_resource type="Texture2D" uid="uid://ccopqsno5glfm" path="res://new assettss/flying platform1.png" id="9_mcodj"]
 [ext_resource type="Texture2D" uid="uid://cah640f5m53hx" path="res://new assettss/flying platform2.png" id="10_0jm1u"]
 [ext_resource type="PackedScene" uid="uid://dod8gsfokcg8q" path="res://scenes/evil_slug.tscn" id="10_ckkya"]
+[ext_resource type="PackedScene" uid="uid://cuu5kxr2xydix" path="res://scenes/shards.tscn" id="13_0jm1u"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_mcodj"]
 texture = ExtResource("1_1vlcl")
@@ -96,3 +97,14 @@ position = Vector2(93.25, 21.5)
 
 [node name="evil slug3" parent="enemies" unique_id=470120579 instance=ExtResource("10_ckkya")]
 position = Vector2(285, 21.75)
+
+[node name="Node2D" type="Node2D" parent="." unique_id=237797540]
+
+[node name="shards" parent="Node2D" unique_id=451782700 instance=ExtResource("13_0jm1u")]
+position = Vector2(249.25, 87)
+
+[node name="shards2" parent="Node2D" unique_id=1280413048 instance=ExtResource("13_0jm1u")]
+position = Vector2(9.25, -103.75)
+
+[node name="shards3" parent="Node2D" unique_id=1895767137 instance=ExtResource("13_0jm1u")]
+position = Vector2(45.25, 23.25)

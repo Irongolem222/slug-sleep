@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cuu5kxr2xydix"]
+
+[ext_resource type="Script" uid="uid://ca0nwb8kb6qej" path="res://scripts/shards.gd" id="1_gkxlk"]
+[ext_resource type="Texture2D" uid="uid://cxl3a1rqroijw" path="res://new assettss/crystal shards1.png" id="1_le46w"]
+[ext_resource type="Texture2D" uid="uid://c05hblxpomvl5" path="res://new assettss/collected1.png" id="2_ar0o6"]
+[ext_resource type="Texture2D" uid="uid://b3iuv7jd12xc" path="res://new assettss/crystal shards2.png" id="2_gkxlk"]
+[ext_resource type="Texture2D" uid="uid://cyomlc13lwa1y" path="res://new assettss/collected2.png" id="3_kfkwj"]
+[ext_resource type="Texture2D" uid="uid://dj5vqlk4dtc20" path="res://new assettss/collected3.png" id="4_7umqq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_de6uu"]
+atlas = ExtResource("2_ar0o6")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hc64h"]
+atlas = ExtResource("3_kfkwj")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wmdfr"]
+atlas = ExtResource("4_7umqq")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s547p"]
+atlas = ExtResource("1_le46w")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_qdmff"]
+atlas = ExtResource("2_gkxlk")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_wvhbo"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_de6uu")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_hc64h")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_wmdfr")
+}],
+"loop": 1,
+"name": &"collected",
+"speed": 9.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s547p")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_qdmff")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_2o4a8"]
+radius = 4.0
+height = 16.0
+
+[node name="shards" type="Area2D" unique_id=451782700]
+script = ExtResource("1_gkxlk")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=542025191]
+sprite_frames = SubResource("SpriteFrames_wvhbo")
+autoplay = "default"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=980246046]
+position = Vector2(-1, -1)
+shape = SubResource("CapsuleShape2D_2o4a8")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
