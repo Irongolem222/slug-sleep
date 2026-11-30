@@ -94,7 +94,7 @@ animations = [{
 "duration": 1.0,
 "texture": SubResource("AtlasTexture_dt7fs")
 }],
-"loop": 1,
+"loop": 0,
 "name": &"dying",
 "speed": 9.0
 }, {
@@ -141,3 +141,6 @@ position = Vector2(-0.5, 0)
 shape = SubResource("RectangleShape2D_wvhbo")
 
 [node name="jump sound" type="AudioStreamPlayer2D" parent="." unique_id=536838984]
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=855984702]
+zoom = Vector2(1.2, 1.2)

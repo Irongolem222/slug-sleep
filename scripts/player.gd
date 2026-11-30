@@ -42,5 +42,12 @@ func _physics_process(delta: float) -> void:
 		animated_sprite_2d.flip_h = true
 	
 func die() -> void:
-		animated_sprite_2d.animation = "dying"
-		alive = false
+	if not alive:
+		return
+	alive = false
+	velocity = Vector2.ZERO
+	animated_sprite_2d.play("dying")
+	await animated_sprite_2d.animation_finished
+	await get_tree().create_timer(1.0).timeout
+	get_tree().current_scene.show_game_over()
+	

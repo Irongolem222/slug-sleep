@@ -1,4 +1,8 @@
 extends Node2D
+@onready var score_label: Label = $"HUD/score panel/ScoreLabel"
+@onready var game_over: CanvasLayer = $GameOver
+
+
 
 var score: int = 0
 
@@ -14,6 +18,7 @@ func _process(delta: float) -> void:
 func _setup_level() -> void:
 	
 	#connect shards 
+		#connect shards
 	var shards = $levelroot.get_node_or_null("shards")
 	if shards:
 		for enemy in shards.get_children():
@@ -36,5 +41,18 @@ func on_player_died(body):
 
 func increase_score() -> void:
 	score += 1
-	print(score)
+	score_label.text = "SCORE: %s" % score
 	
+func show_game_over() -> void:
+	game_over.show() 
+	
+
+
+func _on_button_pressed() -> void:
+	get_tree().reload_current_scene()
+	
+
+
+func _on_kill_zone_body_entered(body: Node2D) -> void:
+	if body.has_method("die"):
+		body.die()
