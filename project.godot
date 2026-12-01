@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="slug sleep"
-run/main_scene="uid://dtm47lh3ubaka"
+run/main_scene="uid://bj5adj1lh6w5y"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 

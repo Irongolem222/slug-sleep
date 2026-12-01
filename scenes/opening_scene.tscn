@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://bj5adj1lh6w5y"]
+
+[ext_resource type="Script" uid="uid://dp4wk1f5tpjbw" path="res://scenes/opening_scene.gd" id="1_yrpo6"]
+[ext_resource type="Texture2D" uid="uid://joki1fr25jmm" path="res://new assettss/OPENING SCENE/OPN scene1.png" id="2_oqnsc"]
+[ext_resource type="Texture2D" uid="uid://bag2svj4uucsx" path="res://new assettss/OPENING SCENE/OPN scene2.png" id="3_2mxj8"]
+[ext_resource type="Texture2D" uid="uid://dqltvthfpr6uj" path="res://new assettss/OPENING SCENE/OPN scene3.png" id="4_b26j0"]
+[ext_resource type="Texture2D" uid="uid://chy4gdisyeasa" path="res://new assettss/OPENING SCENE/OPN scene4.png" id="5_y1uuy"]
+[ext_resource type="Texture2D" uid="uid://2f6fc2pugh8o" path="res://new assettss/OPENING SCENE/OPN scene5.png" id="6_ufgib"]
+[ext_resource type="Texture2D" uid="uid://cr1hbuy1jm2ig" path="res://new assettss/OPENING SCENE/OPN scene6.png" id="7_pvybd"]
+[ext_resource type="Texture2D" uid="uid://d3bjyxngk71f4" path="res://new assettss/OPENING SCENE/OPN scene7.png" id="8_82m7v"]
+[ext_resource type="Texture2D" uid="uid://c8yf0mvfr1p5w" path="res://new assettss/OPENING SCENE/OPN scene8.png" id="9_ojkh3"]
+[ext_resource type="Texture2D" uid="uid://d4n1anlnw3eo3" path="res://new assettss/OPENING SCENE/OPN scene9.png" id="10_5cjd8"]
+[ext_resource type="Texture2D" uid="uid://dunb2xegqhir7" path="res://new assettss/OPENING SCENE/OPN scene10.png" id="11_l5jp5"]
+[ext_resource type="Texture2D" uid="uid://eilx8obrmsgr" path="res://new assettss/OPENING SCENE/OPN scene11.png" id="12_irbka"]
+[ext_resource type="Texture2D" uid="uid://b5hurutjedpge" path="res://new assettss/OPENING SCENE/OPN scene12.png" id="13_kba22"]
+[ext_resource type="Texture2D" uid="uid://d02y3fxaplo0e" path="res://new assettss/OPENING SCENE/OPN scene13.png" id="14_ooirh"]
+[ext_resource type="Texture2D" uid="uid://digxp3l528u2s" path="res://new assettss/OPENING SCENE/OPN scene14.png" id="15_cacl5"]
+[ext_resource type="Texture2D" uid="uid://di62ej0h8aypx" path="res://new assettss/OPENING SCENE/OPN scene15.png" id="16_botym"]
+[ext_resource type="Texture2D" uid="uid://bngelwtxkcw6f" path="res://new assettss/OPENING SCENE/OPN scene16.png" id="17_l2ve6"]
+[ext_resource type="Texture2D" uid="uid://dg4uadkgqtcyo" path="res://new assettss/OPENING SCENE/OPN scene17.png" id="18_qwgya"]
+[ext_resource type="Texture2D" uid="uid://bgvop5mvj0bqd" path="res://new assettss/OPENING SCENE/OPN scene18.png" id="19_hrx77"]
+[ext_resource type="Texture2D" uid="uid://b1ppr1ypgr724" path="res://new assettss/OPENING SCENE/OPN scene19.png" id="20_rttne"]
+[ext_resource type="Texture2D" uid="uid://cmv37namximst" path="res://new assettss/OPENING SCENE/OPN scene20.png" id="21_vx1kq"]
+[ext_resource type="Texture2D" uid="uid://bxr7ywt4ucscm" path="res://new assettss/OPENING SCENE/OPN scene21.png" id="22_mpe04"]
+[ext_resource type="Texture2D" uid="uid://okx07jbx6sre" path="res://new assettss/OPENING SCENE/OPN scene22.png" id="23_aboey"]
+[ext_resource type="Texture2D" uid="uid://6tpj35phbvto" path="res://new assettss/OPENING SCENE/OPN scene23.png" id="24_1o2i4"]
+[ext_resource type="Texture2D" uid="uid://blsueoh5fad4u" path="res://new assettss/OPENING SCENE/OPN scene24.png" id="25_k52as"]
+[ext_resource type="Texture2D" uid="uid://ca8p16ts4kpto" path="res://new assettss/OPENING SCENE/OPN scene25.png" id="26_6uqah"]
+[ext_resource type="Texture2D" uid="uid://b6phptapko7qf" path="res://new assettss/OPENING SCENE/OPN scene26.png" id="27_rv2t6"]
+[ext_resource type="Texture2D" uid="uid://dgkpd8855jn26" path="res://new assettss/OPENING SCENE/OPN scene27.png" id="28_ese5y"]
+
+[node name="OpeningScene" type="Control" unique_id=145143797]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_yrpo6")
+frames = Array[Texture2D]([ExtResource("2_oqnsc"), ExtResource("3_2mxj8"), ExtResource("4_b26j0"), ExtResource("5_y1uuy"), ExtResource("6_ufgib"), ExtResource("7_pvybd"), ExtResource("8_82m7v"), ExtResource("9_ojkh3"), ExtResource("10_5cjd8"), ExtResource("11_l5jp5"), ExtResource("12_irbka"), ExtResource("13_kba22"), ExtResource("14_ooirh"), ExtResource("15_cacl5"), ExtResource("16_botym"), ExtResource("17_l2ve6"), ExtResource("18_qwgya"), ExtResource("19_hrx77"), ExtResource("20_rttne"), ExtResource("21_vx1kq"), ExtResource("22_mpe04"), ExtResource("23_aboey"), ExtResource("24_1o2i4"), ExtResource("25_k52as"), ExtResource("26_6uqah"), ExtResource("27_rv2t6"), ExtResource("28_ese5y")])
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=1934801137]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
