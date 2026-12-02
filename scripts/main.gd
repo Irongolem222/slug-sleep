@@ -5,6 +5,7 @@ extends Node2D
 
 
 var score: int = 0
+var total_shards: int = 0
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
@@ -21,6 +22,7 @@ func _setup_level() -> void:
 		#connect shards
 	var shards = $levelroot.get_node_or_null("shards")
 	if shards:
+		total_shards = shards.get_child_count() 
 		for enemy in shards.get_children():
 			enemy.collected.connect(increase_score)
 	
@@ -42,6 +44,9 @@ func on_player_died(body):
 func increase_score() -> void:
 	score += 1
 	score_label.text = "SCORE: %s" % score
+	if score >= total_shards:
+		await get_tree().create_timer(1.0).timeout
+		get_tree().change_scene_to_file("res://scenes/cut_scene.tscn")
 	
 func show_game_over() -> void:
 	game_over.show() 

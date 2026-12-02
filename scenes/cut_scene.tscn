@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cqex88v2v4rma"]
+
+[ext_resource type="Script" uid="uid://p2a7asjf3mer" path="res://scenes/cut_scene.gd" id="1_5gp8g"]
+[ext_resource type="Texture2D" uid="uid://bwybcsjw6h7ej" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]14.png" id="2_e23a4"]
+[ext_resource type="Texture2D" uid="uid://bb7k5k8p26kcj" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]13.png" id="3_24q5d"]
+[ext_resource type="Texture2D" uid="uid://deeop5ikvgfiv" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]12.png" id="4_s7pxr"]
+[ext_resource type="Texture2D" uid="uid://cqgcl4b3htu40" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]11.png" id="5_5lf38"]
+[ext_resource type="Texture2D" uid="uid://b7b516nwxtusf" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]10.png" id="6_kqsgl"]
+[ext_resource type="Texture2D" uid="uid://bpt1hvksid56k" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]9.png" id="7_uplfe"]
+[ext_resource type="Texture2D" uid="uid://dxr1ovh3k0nae" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]8.png" id="8_hccb0"]
+[ext_resource type="Texture2D" uid="uid://bkugqxb1i16dk" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]7.png" id="9_reycj"]
+[ext_resource type="Texture2D" uid="uid://ipqcfec48e36" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]6.png" id="10_vhtc6"]
+[ext_resource type="Texture2D" uid="uid://ny8hlrehybm3" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]5.png" id="11_3jskj"]
+[ext_resource type="Texture2D" uid="uid://cy0m6rnloqi2x" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]4.png" id="12_de80q"]
+[ext_resource type="Texture2D" uid="uid://bolxvjnfa8kso" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]3.png" id="13_6saxa"]
+[ext_resource type="Texture2D" uid="uid://binvykvol7u4j" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]2.png" id="14_o6ook"]
+[ext_resource type="Texture2D" uid="uid://dbrerkjlx8m2w" path="res://new assettss/cut scene/cut scene imgs [uno rvrs]1.png" id="15_qpgmq"]
+[ext_resource type="FontFile" uid="uid://co7obg2o7b1pk" path="res://new assettss/fonts/Vintage Stickers.otf" id="16_24q5d"]
+
+[node name="CutScene" type="Control" unique_id=121786167]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_5gp8g")
+frames = Array[Texture2D]([ExtResource("2_e23a4"), ExtResource("3_24q5d"), ExtResource("4_s7pxr"), ExtResource("5_5lf38"), ExtResource("6_kqsgl"), ExtResource("7_uplfe"), ExtResource("8_hccb0"), ExtResource("9_reycj"), ExtResource("10_vhtc6"), ExtResource("11_3jskj"), ExtResource("12_de80q"), ExtResource("13_6saxa"), ExtResource("14_o6ook"), ExtResource("15_qpgmq")])
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=607467028]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="playagain" type="Button" parent="." unique_id=1173553392]
+layout_mode = 1
+offset_left = 141.0
+offset_top = 162.0
+offset_right = 282.0
+offset_bottom = 207.0
+theme_override_colors/font_color = Color(0.97355646, 0.81017387, 1, 1)
+theme_override_fonts/font = ExtResource("16_24q5d")
+theme_override_font_sizes/font_size = 38
+text = "Play again"
+
+[connection signal="pressed" from="playagain" to="." method="_on_playagain_pressed"]
