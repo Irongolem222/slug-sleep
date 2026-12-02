@@ -22,6 +22,8 @@ after u click on run game , there will be opening scene of my game in which the 
 
 just click on the run game button from this link[https://irongolemm.itch.io/slugvalley]
 
+Ai usage: almost none but used to debug some part (it was a rename issue which i did spend 3 hrs looking for so after giving up i used ai to debug it) and used some tutorials for the rest 
+
 
 ## Made by
 
